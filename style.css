@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#map {
+    display: grid;
+    grid-template-columns: repeat(5, 50px);
+    gap: 5px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.player {
+    background-color: #3498db;
+    color: white;
+}
+
+.goal {
+    background-color: #2ecc71;
+    color: white;
+}
+
+.obstacle {
+    background-color: #2c3e50;
+}
+
+.path {
+    background-color: #f1c40f;
+}
